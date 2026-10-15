@@ -20,6 +20,8 @@ class Event
     end
   end
 
+  def self.recruitement? = config.fetch("recruitement")
+
   def initialize(
     at:,
     type:,
